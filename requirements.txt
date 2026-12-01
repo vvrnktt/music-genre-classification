@@ -1,0 +1,6 @@
+     streamlit
+     numpy
+     librosa
+     tensorflow-cpu
+     matplotlib
+     pillow
